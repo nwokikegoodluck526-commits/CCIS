@@ -369,7 +369,7 @@ details p { padding: 0 1.4rem 1.2rem; margin: 0; color: var(--muted); }
 
 /* ===== Footer ===== */
 .site-footer { background: #0b1f33; color: #a9bccd; padding: 4rem 0 2rem; font-size: 0.93rem; }
-.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2.5rem; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 2.5rem; }
 .site-footer h4 { color: #fff; font-size: 1rem; }
 .site-footer a:not(.logo) { display: block; color: #a9bccd; text-decoration: none; margin-bottom: 0.4em; }
 .site-footer a:not(.logo):hover { color: #fff; }
